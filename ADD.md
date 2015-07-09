@@ -47,11 +47,15 @@ Map
 - Rough storyboard of app (1 day)
 - Read Yelp API & Google Places API (1 day)
 - Make test user (1 day)
+
 ## 7/20 - 7/24
 - Implement Yelp API
+
 ## 7/27 - 7/31
 - Implement Google Places API
+
 ## 8/03 - 8/07
 - Make an interactive map
+
 ## 8/10 - 8/14
 - Debug
