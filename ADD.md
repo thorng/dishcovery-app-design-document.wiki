@@ -4,6 +4,8 @@ My app, Dishcovery, caters to adventure-seeker foodies in "traveling the world" 
 
 # Audience
 
+Target: Adventure-loving foodies who love trying new things!
+
 They only need a minute to use the app during breakfast, lunch, or dinner.
 
 Target audience age: Millenials, 18-25
@@ -22,15 +24,15 @@ I am using Yelp's API for restaurant database, location, rating, and hours; and 
 
 ## Screens
 
-1. Lets user choose meal budget and radius of travel
+1. Lets user choose meal budget (if allowed by Yelp or Google) and radius of travel
 2. Shows the user the restaurant chosen for him/her
 3. A map of the world in grey, with "countries" that the user has eaten at in green
-4. Login screen
 
 ## View/View Controllers/Classes
 
 Views: 1 for every controller
 View Controllers: 4: meal budget/radius of travel, restaurant chosen for him/her, map 
+Classes: 
 
 ## Data Models
 
