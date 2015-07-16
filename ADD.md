@@ -2,6 +2,8 @@
 
 My app, Dishcovery, caters to adventure-seeker foodies in "traveling the world" by instantly suggesting restaurants from countries they’ve never tried before within their budget and distance constraints. 
 
+(another possible feature not in mvp: save "countries" that the user liked; could later tap that country again to reveal more top restaurants with that country)
+
 # Audience
 
 They only need a minute to use the app during breakfast, lunch, or dinner.
@@ -49,7 +51,6 @@ Map
 
 ## 7/20 - 7/24
 - Implement Yelp API
-- 
 - Flesh out Design Doc
 
 ## 7/27 - 7/31
