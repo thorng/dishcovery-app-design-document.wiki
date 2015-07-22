@@ -68,6 +68,7 @@ Map
 - [x] Implement Google Places API
 - [x] Flesh out Design Doc
 - [x] Implement CoreLocation Framework, get user's longitude/latitude
+- [x] Parse txt file of countries into a Dictionary
 - [ ] Implement Realm
 - [ ] Create randomizer algorithm
 - [ ] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
