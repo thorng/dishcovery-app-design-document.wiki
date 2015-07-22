@@ -66,19 +66,19 @@ Map
 - [x] Implement Google Places API
 - [x] Flesh out Design Doc
 - [x] Implement CoreLocation Framework, get user's longitude/latitude
-- [] Implement Realm
-- [] Create randomizer algorithm
-- [] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
-- [] Finish MVP!! :dancer: 
+- [ ] Implement Realm
+- [ ] Create randomizer algorithm
+- [ ] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
+- [ ] Finish MVP!! :dancer: 
 
 ## 7/27 - 7/31
-- [] Start polishing app
-- [] Debug/Clean code
-- [] Make an elegant Sketch mockup
-- [] Import Sketch assets
+- [ ] Start polishing app
+- [ ] Debug/Clean code
+- [ ] Make an elegant Sketch mockup
+- [ ] Import Sketch assets
 
 ## 8/03 - 8/07
-- [] Make an interactive map using Google Maps API
+- [ ] Make an interactive map using Google Maps API
 
 ## 8/10 - 8/14
-- [] Debug
+- [ ] Debug
