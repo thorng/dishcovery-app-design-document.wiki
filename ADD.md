@@ -6,6 +6,8 @@ My app, Dishcovery, caters to adventure-seeker foodies in "traveling the world" 
 
 # Audience
 
+Dishcovery targets adventure-seeking foodies who wish to culturally diversify themselves by traveling and exploring, but also have a day-to-day routine and thus cannot travel and explore every day.
+
 They only need a minute to use the app during breakfast, lunch, or dinner.
 
 Target audience age: Millenials, 18-25
@@ -20,19 +22,31 @@ A UI kind of like Codecademy -- clean and rewarding -- is what inspires my desig
 
 ## External Services
 
-I am using Yelp's API for restaurant database, location, rating, and hours; and the Google Places API for prices.
+* Google Place's API for restaurant database, location, rating, and hours
+* CoreLocation Framework to grab the user's current location
+* SwiftCSV to parse a .csv file into a Swift dictionary
+* Realm to store user's food history
 
 ## Screens
 
 1. Lets user choose meal budget and radius of travel
 2. Shows the user the restaurant chosen for him/her
 3. A map of the world in grey, with "countries" that the user has eaten at in green
-4. Login screen
 
 ## View/View Controllers/Classes
 
-Views: 1 for every controller
-View Controllers: 4: meal budget/radius of travel, restaurant chosen for him/her, map 
+Classes:
+1. One for every View Controller
+2. .csv parser class
+3. Country randomizer algorithm class
+
+Views: 
+1. One for every controller
+
+View Controllers: 
+1. Meal budget/radius of travel
+2. Restaurant chosen for him/her
+3. Map 
 
 ## Data Models
 
@@ -45,20 +59,26 @@ Map
 
 # MVP Milestones
 ## 7/13 - 7/17
-- Rough storyboard of app (1 day)
-- Read Yelp API & Google Places API (1 day)
-- Make test user (1 day) (maybe not)
+- [x] Rough storyboard of app (1 day)
+- [x] Read Yelp API & Google Places API (1 day)
 
 ## 7/20 - 7/24
-- Implement Yelp API
-- Flesh out Design Doc
+- [x] Implement Google Places API
+- [x] Flesh out Design Doc
+- [x] Implement CoreLocation Framework, get user's longitude/latitude
+- [] Implement Realm
+- [] Create randomizer algorithm
+- [] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
+- [] Finish MVP!! :dancer: 
 
 ## 7/27 - 7/31
-- Implement Google Places API
+- [] Start polishing app
+- [] Debug/Clean code
+- [] Make an elegant Sketch mockup
+- [] Import Sketch assets
 
 ## 8/03 - 8/07
-- Make an interactive map using Google Maps API
-- Design the app using Sketch (2 day)
+- [] Make an interactive map using Google Maps API
 
 ## 8/10 - 8/14
-- Debug
+- [] Debug
