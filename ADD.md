@@ -16,7 +16,9 @@ Target audience age: Millenials, 18-25
 
 When the user opens the app, he is greeted with two questions, both of which he answers with two button taps: How much do you want to spend this meal? How far do you want to travel? Based on these constraints, the app will then take the user to a screen where a new exotic restaurant is waiting for the user -- a restaurant from a country of which the user has most likely never tried before. After eating, he/she presses the "Eaten" button, and the app takes the user to a world map with a country filled in green. This is the country the user just ate at. The joy of shading these countries green, in addition to the pleasure of discovering and learning something new every time he/she uses Dishcovery, are what drives the user to keep using the app.
 
-A UI kind of like Codecademy -- clean and rewarding -- is what inspires my design.
+UI Inspirations:
+- Codecademy.org
+- QuizUp
 
 # Technical
 
