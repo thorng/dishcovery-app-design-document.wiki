@@ -69,12 +69,13 @@ Map
 - [x] Flesh out Design Doc
 - [x] Implement CoreLocation Framework, get user's longitude/latitude
 - [x] Parse txt file of countries into a Dictionary
-- [ ] Implement Realm
-- [ ] Create randomizer algorithm
-- [ ] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
+- [x] Create randomizer algorithm
+- [x] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
 - [ ] Finish MVP!! :dancer: 
 
 ## 7/27 - 7/31
+- [ ] Display restaurant on new InfoViewController!
+
 - [ ] Start polishing app
 - [ ] Debug/Clean code
 - [ ] Make an elegant Sketch mockup
