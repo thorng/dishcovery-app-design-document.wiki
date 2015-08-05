@@ -84,6 +84,7 @@ Map
 - [x] Create a beautiful Sketch mockup
 - [ ] Implement Sketch assets into XCode
 - [ ] Start polishing app
+- [ ] Improve randomizer algorithm
 
 ## 8/03 - 8/07
 - [ ] Make an interactive map using Google Maps API
