@@ -32,8 +32,10 @@ UI Inspirations:
 ## Screens
 
 1. Lets user choose meal budget and radius of travel
-2. Shows the user the restaurant chosen for him/her
-3. A map of the world in grey, with "countries" that the user has eaten at in green
+2. Shows the user the 3 restaurants chosen for him/her
+3. Shows more detailed results for each restaurant after the user clicks on a restaurant
+4. A map of the world in grey, with "countries" that the user has eaten at in green
+5. Loading screen
 
 ## View/View Controllers/Classes
 
@@ -41,9 +43,12 @@ Classes:
 1. One for every View Controller
 2. .csv parser class
 3. Country randomizer algorithm class
+4. Restaurant Object
+5. Network class for network requests
 
 Views: 
 1. One for every controller
+2. One for every restaurant choice (3 max for restaurant overview screen)
 
 View Controllers: 
 1. Meal budget/radius of travel
@@ -71,18 +76,18 @@ Map
 - [x] Parse txt file of countries into a Dictionary
 - [x] Create randomizer algorithm
 - [x] Link all variables collected (CoreLocation, Randomizer) with Google Places API to get info
-- [ ] Finish MVP!! :dancer: 
+- [x] Finish MVP!! :dancer: 
 
 ## 7/27 - 7/31
-- [ ] Display restaurant on new InfoViewController!
-
+- [x] Display restaurant on new InfoViewController!
+- [ ] Create a ViewController for restaurant picker, 3 restaurants
+- [x] Create a beautiful Sketch mockup
+- [ ] Implement Sketch assets into XCode
 - [ ] Start polishing app
-- [ ] Debug/Clean code
-- [ ] Make an elegant Sketch mockup
-- [ ] Import Sketch assets
 
 ## 8/03 - 8/07
 - [ ] Make an interactive map using Google Maps API
+- [ ] Debug/Clean code
 
 ## 8/10 - 8/14
 - [ ] Debug
